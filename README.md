@@ -149,8 +149,8 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 
 ## 🏅 Achievements & Technical Experience
 
-- **Second Prize — National-Level Technical Event:** Recognized for a technical project/presentation.
-- **LeetCode Contest Rating — 1510 (December 2026):** Personal contest milestone; global rating eligibility was still in progress at the time.
+- **Second Prize — National-Level Technical Event.**
+- **LeetCode Contest Rating — 1510 (as of December 4, 2026).**
 - **DRDL — Project Intern (two engagements):** Project work included an embedded-system controller, VHDL-based design, UART/RS-232 communication, and circuit-level simulation.
 - **IETE Hyderabad Centre — Embedded IoT Training:** Completed a 30-day technical programme.
 
