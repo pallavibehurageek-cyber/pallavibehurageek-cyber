@@ -205,15 +205,30 @@ ANSYS HFSS · Altair FEKO · ESP32 · Arduino · Antenna simulation · Embedded 
 
 ---
 
-## 📡 Engineering Focus Map & GitHub Language Activity
+## 📡 Skill & Language Radars
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-focus-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/engineering-focus-light.svg"/>
-    <img src="assets/engineering-focus-dark.svg" alt="Engineering focus map" width="64%"/>
-  </picture>
-  <p><sub>The focus map shows areas represented in current projects; it is not a proficiency score.</sub></p>
+  <table width="100%">
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-focus-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/engineering-focus-light.svg"/>
+          <img src="assets/engineering-focus-dark.svg" alt="Hardware engineering focus radar" width="100%"/>
+        </picture>
+        <strong>Hardware Engineering Focus</strong>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/language-radar-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/language-radar-light.svg"/>
+          <img src="assets/language-radar-dark.svg" alt="Programming and HDL language radar" width="100%"/>
+        </picture>
+        <strong>Programming & HDL Languages</strong>
+      </td>
+    </tr>
+  </table>
+  <p><sub>These maps group areas and languages represented in current projects; they are not proficiency scores. The card below reflects GitHub's detected language distribution across public repositories.</sub></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&theme=github_dark&hide_border=true"/>
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&theme=default&hide_border=true"/>
