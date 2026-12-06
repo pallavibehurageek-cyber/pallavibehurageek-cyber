@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="360" viewBox="0 0 660 360" role="img" aria-label="Hardware engineering focus map">
+<rect width="660" height="360" rx="20" fill="#0B1220"/>
+<g stroke="#334155" fill="none" stroke-width="1.5"><polygon points="330,82 448,164 403,290 257,290 212,164"/><polygon points="330,112 419,173 385,267 275,267 241,173"/><polygon points="330,142 390,183 367,244 293,244 270,183"/><path d="M330 180V82M330 180L448 164M330 180L403 290M330 180L257 290M330 180L212 164"/></g>
+<polygon points="330,54 470,123 418,270 242,270 190,123" fill="#7C3AED" fill-opacity=".13" stroke="#7C3AED" stroke-width="3"/>
+<g fill="#7C3AED" stroke="#0B1220" stroke-width="3"><circle cx="330" cy="54" r="7"/><circle cx="470" cy="123" r="7"/><circle cx="418" cy="270" r="7"/><circle cx="242" cy="270" r="7"/><circle cx="190" cy="123" r="7"/></g>
+<circle cx="330" cy="180" r="31" fill="#1E293B" stroke="#7C3AED" stroke-width="2"/>
+<text x="330" y="185" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#E5E7EB">RTL</text>
+<text x="330" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#E5E7EB">RTL DESIGN</text><text x="522" y="125" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#E5E7EB">VERIFICATION</text><text x="448" y="300" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#E5E7EB">COMPUTER ARCH.</text><text x="212" y="300" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#E5E7EB">DSP / FFT</text><text x="135" y="125" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#E5E7EB">AI HARDWARE</text>
+<text x="330" y="340" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#94A3B8">Areas represented in current projects — not a proficiency rating</text>
+</svg>
