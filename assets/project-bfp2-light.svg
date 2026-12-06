@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Hessian-Guided BFP2 Accelerator">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DB2777"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="218" rx="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="18" y="18" width="112" height="184" rx="15" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="39" y="44" width="70" height="70" rx="15" fill="url(#g)" opacity=".18"/>
+<text x="74" y="91" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#DB2777">AI</text>
+<path d="M45 139H103M45 151H90M45 163H98" stroke="#DB2777" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<text x="158" y="55" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#DB2777">FEATURED HARDWARE PROJECT</text>
+<text x="158" y="100" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#0F172A">Hessian-Guided BFP2 Accelerator</text>
+<text x="158" y="129" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#475569">2-bit block floating point · Hardware-aware quantization</text>
+<rect x="38" y="158" width="154" height="30" rx="15" fill="#EEF2FF" stroke="#C7D2FE"/><text x="115" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#DB2777">SystemVerilog</text><rect x="208" y="158" width="154" height="30" rx="15" fill="#EEF2FF" stroke="#C7D2FE"/><text x="285" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#DB2777">PyTorch</text><rect x="378" y="158" width="154" height="30" rx="15" fill="#EEF2FF" stroke="#C7D2FE"/><text x="455" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#DB2777">AI Hardware</text>
+<path d="M820 34h38v38" fill="none" stroke="#DB2777" stroke-width="3" opacity=".75"/>
+<path d="M842 34h16v16" fill="none" stroke="#DB2777" stroke-width="3" opacity=".75"/>
+</svg>
