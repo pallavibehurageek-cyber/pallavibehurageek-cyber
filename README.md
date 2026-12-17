@@ -228,7 +228,7 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/FFT_IFFT-7C3AED?style=for-the-badge" alt="FFT and IFFT" />
   <img src="https://img.shields.io/badge/Fixed--Point_DSP-6D28D9?style=for-the-badge" alt="Fixed-point DSP" />
   <img src="https://img.shields.io/badge/CORDIC-7C3AED?style=for-the-badge" alt="CORDIC" />
-  <img src="https://img.shields.io/badge/FP4_/_FP8-9333EA?style=for-the-badge" alt="FP4 and FP8" />
+  <img src="https://img.shields.io/badge/FP4_FP8-9333EA?style=for-the-badge" alt="FP4 and FP8" />
   <img src="https://img.shields.io/badge/Block_Floating_Point-6D28D9?style=for-the-badge" alt="Block floating point" />
   <img src="https://img.shields.io/badge/Quantization-7E22CE?style=for-the-badge" alt="Quantization" />
 </p>
