@@ -33,8 +33,6 @@ jobs:
 
       - name: Generate dashboard SVG
         run: python scripts/update_dashboard.py
-        env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit refreshed dashboard
         run: |
