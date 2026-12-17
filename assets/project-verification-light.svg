@@ -5,7 +5,7 @@
 <rect x="39" y="44" width="70" height="70" rx="15" fill="url(#g)" opacity=".16"/>
 <path d="M52 62H96V96H52Z" fill="none" stroke="#059669" stroke-width="4"/>
 <path d="M60 79L69 88L88 68" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="158" y="55" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#047857">RTL DESIGN & VERIFICATION</text>
+<text x="158" y="55" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#047857">RTL DESIGN &amp; VERIFICATION</text>
 <text x="158" y="100" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#0F172A">AMBA Peripheral Verification</text>
 <text x="158" y="129" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#475569">AXI4-Lite PWM · APB RAM · Modular testbenches</text>
 <rect x="38" y="158" width="154" height="30" rx="15" fill="#F1F5F9" stroke="#CBD5E1"/><text x="115" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#047857">SystemVerilog</text>
