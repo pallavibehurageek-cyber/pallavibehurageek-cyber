@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/electronics-banner.svg" alt="Pallavi Behura — RTL design, verification and AI hardware" width="100%" />
+<img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/electronics-banner.svg" alt="Pallavi Behura — RTL design, verification and AI hardware" width="100%" />
 
 <table width="100%">
   <tr>
@@ -27,7 +27,7 @@
       <p>
         <img src="https://komarev.com/ghpvc/?username=pallavibehurageek-cyber&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
         <img src="https://img.shields.io/github/followers/pallavibehurageek-cyber?style=for-the-badge&logo=github&label=FOLLOWERS&color=0EA5E9" alt="GitHub followers" />
-        <a href="https://github.com/pallavibehurageek-cyber/pallavibehurageek-cyber/actions/workflows/contribution-snake.yml"><img src="https://github.com/pallavibehurageek-cyber/pallavibehurageek-cyber/actions/workflows/contribution-snake.yml/badge.svg" alt="Contribution animation workflow" /></a>
+        <a href="https://github.com/pallavibehurageek-cyber/pallavibehurageek-cyber/actions/workflows/github-dashboard.yml"><img src="https://github.com/pallavibehurageek-cyber/pallavibehurageek-cyber/actions/workflows/github-dashboard.yml/badge.svg" alt="Live dashboard refresh workflow" /></a>
       </p>
     </td>
   </tr>
@@ -36,9 +36,9 @@
 <p>
   <a href="#about">About</a> ·
   <a href="#featured-project-gallery">Projects</a> ·
-  <a href="#rtl-design--verification">RTL & DV</a> ·
-  <a href="#technical-toolkit">Skills</a> ·
-  <a href="#live-github-dashboard">GitHub Activity</a>
+  <a href="#amba-peripheral-rtl--verification">AMBA RTL & DV</a> ·
+  <a href="#technical-toolkit">Technical Toolkit</a> ·
+  <a href="#live-github-dashboard">GitHub Dashboard</a>
 </p>
 
 </div>
@@ -70,60 +70,48 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
     <tr>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/project-maskcore-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="assets/project-maskcore-light.svg" />
-            <img src="assets/project-maskcore-dark.svg" alt="MaskCore side-channel-aware CNN accelerator" width="100%" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-maskcore-dark.svg" alt="MaskCore side-channel-aware CNN accelerator" width="100%" />
         </a>
       </td>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/project-bfp2-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="assets/project-bfp2-light.svg" />
-            <img src="assets/project-bfp2-dark.svg" alt="Hessian-guided BFP2 accelerator" width="100%" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-bfp2-dark.svg" alt="Hessian-guided BFP2 accelerator" width="100%" />
         </a>
       </td>
     </tr>
     <tr>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/project-fft-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="assets/project-fft-light.svg" />
-            <img src="assets/project-fft-dark.svg" alt="4096-point FFT and IFFT accelerator" width="100%" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-fft-dark.svg" alt="4096-point FFT and IFFT accelerator" width="100%" />
         </a>
       </td>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/project-systolic-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="assets/project-systolic-light.svg" />
-            <img src="assets/project-systolic-dark.svg" alt="8 by 8 weight-stationary systolic array" width="100%" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-systolic-dark.svg" alt="8 by 8 weight-stationary systolic array" width="100%" />
         </a>
       </td>
     </tr>
     <tr>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/pallavibehurageek-cyber/RISC-V-SoC-Custom-ML-Accelerator">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/project-soc-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="assets/project-soc-light.svg" />
-            <img src="assets/project-soc-dark.svg" alt="RISC-V SoC with custom ML accelerator" width="100%" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-soc-dark.svg" alt="RISC-V SoC with custom ML accelerator" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center" valign="middle">
+        <a href="https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer">
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-evofft.svg" alt="EvoFFT mixed-precision FFT optimizer" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center" valign="middle">
+        <a href="https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification">
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-apb-ram.svg" alt="APB RAM RTL and UVM verification project" width="100%" />
         </a>
       </td>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/project-verification-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="assets/project-verification-light.svg" />
-            <img src="assets/project-verification-dark.svg" alt="AMBA peripheral RTL design and verification projects" width="100%" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-axi-pwm.svg" alt="AXI4-Lite PWM peripheral RTL and verification project" width="100%" />
         </a>
       </td>
     </tr>
@@ -141,24 +129,36 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 
 ---
 
-## RTL Design & Verification
+## AMBA Peripheral RTL & Verification
+
+<div align="center">
+  <a href="https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification">
+    <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-axi-pwm.svg" alt="AXI4-Lite PWM project card" width="100%" />
+  </a>
+</div>
 
 ### [AXI4-Lite PWM Peripheral](https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification)
 
-**Verilog · AXI4-Lite · SystemVerilog · UVM-oriented verification**
+**Verilog · AMBA AXI4-Lite · SystemVerilog verification**
 
 - Independent read/write FSMs for AW, W, B, AR and R channels.
 - Memory-mapped control, duty, period and status registers; WSTRB support.
 - Fixed-duty and breathing modes, sticky overflow status with write-one-to-clear behavior, and interrupt output.
-- Separate RTL testbench and UVM environment with driver, monitor, scoreboard, sequences, RAL, assertions and coverage sources. Full UVM/SVA simulator validation remains pending as documented in the repository.
+- Separate RTL testbench and UVM-oriented environment with driver, monitor, scoreboard, sequences, RAL, assertions and coverage sources. Full UVM/SVA simulator validation status is documented in the repository.
+
+<div align="center">
+  <a href="https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification">
+    <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-apb-ram.svg" alt="APB RAM project card" width="100%" />
+  </a>
+</div>
 
 ### [APB RAM — RTL & UVM Verification](https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification)
 
-**SystemVerilog · AMBA APB · Verification**
+**SystemVerilog · AMBA APB · UVM-oriented verification**
 
-- 32-word × 32-bit memory-mapped RAM with configurable wait-state behavior.
+- 32-word × 32-bit memory-mapped RAM with configurable 0-, 1- and 2-wait-state behavior.
 - Verification components include stimulus, driver, monitor, scoreboard, assertions and functional-coverage sources.
-- Covers reset, read/write integrity, wait states, boundary cases and back-to-back transfers. Full UVM/SVA regression status is documented in the repository.
+- Covers reset, read/write integrity, wait states, boundary cases and back-to-back transfers. The repository includes an Icarus Verilog smoke-test CI flow and Riviera-PRO UVM testbench collateral.
 
 **More digital design work:** [Tomasulo Microarchitecture Lab](https://github.com/pallavibehurageek-cyber/Tomasulo-Microarchitecture-Lab) · [5-Stage MIPS32 CPU](https://github.com/pallavibehurageek-cyber/RISC-MIPS32-CPU-Verilog) · [8-bit UART](https://github.com/pallavibehurageek-cyber/8-bit-RTL-UART-Communication-System) · [Weighted Round-Robin Arbiter](https://github.com/pallavibehurageek-cyber/Weighted-Round-Robin-Arbiter-Verilog) · [128-Point Fixed-Point FFT](https://github.com/pallavibehurageek-cyber/128-Point-Fixed-Point-FFT-Hardware-Accelerator)
 
@@ -166,38 +166,93 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 
 ## Technical Toolkit
 
-**HDL & digital design**
+<p align="center"><strong>HDL · RTL · INTERCONNECTS</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Verilog-2563EB?style=for-the-badge" alt="Verilog" />
+  <img src="https://img.shields.io/badge/SystemVerilog-1D4ED8?style=for-the-badge" alt="SystemVerilog" />
+  <img src="https://img.shields.io/badge/VHDL-4338CA?style=for-the-badge" alt="VHDL" />
+  <img src="https://img.shields.io/badge/RTL_Design-0F766E?style=for-the-badge" alt="RTL design" />
+  <img src="https://img.shields.io/badge/AMBA-0F766E?style=for-the-badge" alt="AMBA" />
+  <img src="https://img.shields.io/badge/AXI4--Lite-0D9488?style=for-the-badge" alt="AXI4-Lite" />
+  <img src="https://img.shields.io/badge/APB-14B8A6?style=for-the-badge" alt="APB" />
+  <img src="https://img.shields.io/badge/RISC--V-334155?style=for-the-badge" alt="RISC-V" />
+  <img src="https://img.shields.io/badge/UART-475569?style=for-the-badge" alt="UART" />
+</p>
 
-![Verilog](https://img.shields.io/badge/Verilog-2563EB?style=flat-square)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-2563EB?style=flat-square)
-![VHDL](https://img.shields.io/badge/VHDL-2563EB?style=flat-square)
-![RISC-V](https://img.shields.io/badge/RISC--V-334155?style=flat-square)
-![AXI4-Lite](https://img.shields.io/badge/AXI4--Lite-0F766E?style=flat-square)
-![APB](https://img.shields.io/badge/APB-0F766E?style=flat-square)
+<p align="center"><strong>DESIGN VERIFICATION</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SystemVerilog_Testbenches-1E40AF?style=for-the-badge" alt="SystemVerilog testbenches" />
+  <img src="https://img.shields.io/badge/UVM_Components-3730A3?style=for-the-badge" alt="UVM components" />
+  <img src="https://img.shields.io/badge/SVA-6D28D9?style=for-the-badge" alt="SystemVerilog Assertions" />
+  <img src="https://img.shields.io/badge/Functional_Coverage-7C3AED?style=for-the-badge" alt="Functional coverage" />
+  <img src="https://img.shields.io/badge/Scoreboards-9333EA?style=for-the-badge" alt="Scoreboards" />
+  <img src="https://img.shields.io/badge/Protocol_Checking-6B21A8?style=for-the-badge" alt="Protocol checking" />
+  <img src="https://img.shields.io/badge/Waveform_Debugging-86198F?style=for-the-badge" alt="Waveform debugging" />
+</p>
+<p align="center"><sub>Drivers · Monitors · Sequences · Register-model collateral · Assertions · Directed/randomized stimulus · Regression and debug</sub></p>
 
-**Verification, FPGA & EDA**
+<p align="center"><strong>FPGA · SIMULATION · EDA</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AMD_Xilinx_Vivado-CC2936?style=for-the-badge&logo=amd&logoColor=white" alt="AMD Xilinx Vivado" />
+  <img src="https://img.shields.io/badge/Intel_Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel Quartus" />
+  <img src="https://img.shields.io/badge/Icarus_Verilog-334155?style=for-the-badge" alt="Icarus Verilog" />
+  <img src="https://img.shields.io/badge/Riviera--PRO-475569?style=for-the-badge" alt="Riviera-PRO" />
+  <img src="https://img.shields.io/badge/GTKWave-475569?style=for-the-badge" alt="GTKWave" />
+  <img src="https://img.shields.io/badge/Yosys-166534?style=for-the-badge" alt="Yosys" />
+  <img src="https://img.shields.io/badge/Cadence_Genus-B91C1C?style=for-the-badge" alt="Cadence Genus" />
+  <img src="https://img.shields.io/badge/OpenROAD-0F766E?style=for-the-badge" alt="OpenROAD" />
+  <img src="https://img.shields.io/badge/OpenRAM-0F766E?style=for-the-badge" alt="OpenRAM" />
+</p>
+<p align="center"><sub>RTL simulation · FPGA synthesis and implementation · ASIC synthesis · Timing analysis · PPA evaluation · Physical-design experiments</sub></p>
 
-![Vivado](https://img.shields.io/badge/Vivado-CC2936?style=flat-square)
-![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog-334155?style=flat-square)
-![GTKWave](https://img.shields.io/badge/GTKWave-334155?style=flat-square)
-![Riviera-PRO](https://img.shields.io/badge/Riviera--PRO-334155?style=flat-square)
-![Quartus](https://img.shields.io/badge/Quartus-2563EB?style=flat-square)
-![Yosys](https://img.shields.io/badge/Yosys-166534?style=flat-square)
-![OpenROAD](https://img.shields.io/badge/OpenROAD-334155?style=flat-square)
-![Cadence Genus](https://img.shields.io/badge/Cadence_Genus-B91C1C?style=flat-square)
+<p align="center"><strong>PROGRAMMING · AUTOMATION · DEVELOPMENT</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/RISC--V_Assembly-334155?style=for-the-badge" alt="RISC-V Assembly" />
+  <img src="https://img.shields.io/badge/Tcl-334155?style=for-the-badge" alt="Tcl" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
-Testbench development · Drivers · Monitors · Scoreboards · Assertions · Functional coverage · Waveform debugging · Synthesis · Timing analysis · PPA evaluation
+<p align="center"><strong>DSP · NUMERICAL COMPUTING · AI HARDWARE</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/GNU_Octave-0790C0?style=for-the-badge" alt="GNU Octave" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/FFT_/_IFFT-7C3AED?style=for-the-badge" alt="FFT and IFFT" />
+  <img src="https://img.shields.io/badge/Fixed--Point_DSP-6D28D9?style=for-the-badge" alt="Fixed-point DSP" />
+  <img src="https://img.shields.io/badge/CORDIC-7C3AED?style=for-the-badge" alt="CORDIC" />
+  <img src="https://img.shields.io/badge/FP4_/_FP8-9333EA?style=for-the-badge" alt="FP4 and FP8" />
+  <img src="https://img.shields.io/badge/Block_Floating_Point-6D28D9?style=for-the-badge" alt="Block floating point" />
+  <img src="https://img.shields.io/badge/Quantization-7E22CE?style=for-the-badge" alt="Quantization" />
+</p>
+<p align="center"><sub>Radix FFT · Matrix multiplication · Systolic arrays · Low-bit inference · Hessian-guided grouping · Hardware/software evaluation</sub></p>
 
-**Programming, DSP & AI/ML**
+<p align="center"><strong>HARDWARE SECURITY · IMPLEMENTATION ANALYSIS</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Arithmetic_Masking-9D174D?style=for-the-badge" alt="Arithmetic masking" />
+  <img src="https://img.shields.io/badge/TVLA-BE185D?style=for-the-badge" alt="TVLA" />
+  <img src="https://img.shields.io/badge/ADLA-DB2777?style=for-the-badge" alt="ADLA" />
+  <img src="https://img.shields.io/badge/Second--Order_Analysis-9D174D?style=for-the-badge" alt="Second-order analysis" />
+  <img src="https://img.shields.io/badge/SDF_/_Glitch_Analysis-831843?style=for-the-badge" alt="SDF and glitch analysis" />
+  <img src="https://img.shields.io/badge/45_nm_PDK-7F1D1D?style=for-the-badge" alt="45 nm PDK" />
+  <img src="https://img.shields.io/badge/PPA_Analysis-9F1239?style=for-the-badge" alt="PPA analysis" />
+</p>
+<p align="center"><sub>Side-channel evaluation · Timing and area comparison · Gate-level simulation · Experimental quantitative information-flow analysis</sub></p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c)
-![C++](https://img.shields.io/badge/C++-334155?style=flat-square&logo=cplusplus)
-![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-RISC-V Assembly · GNU Octave · Tcl · Bash · Git · Linux
+<p align="center"><strong>LAB & MEASUREMENT EQUIPMENT</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Digital_Storage_Oscilloscope-0F766E?style=for-the-badge" alt="Digital storage oscilloscope" />
+  <img src="https://img.shields.io/badge/Logic_Analyzer-0D9488?style=for-the-badge" alt="Logic analyzer" />
+  <img src="https://img.shields.io/badge/Spectrum_Analyzer-0891B2?style=for-the-badge" alt="Spectrum analyzer" />
+  <img src="https://img.shields.io/badge/Vector_Network_Analyzer-155E75?style=for-the-badge" alt="Vector network analyzer" />
+</p>
 
 ---
 
@@ -207,19 +262,11 @@ RISC-V Assembly · GNU Octave · Tcl · Bash · Git · Linux
   <table width="100%">
     <tr>
       <td width="50%" align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-focus-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/engineering-focus-light.svg" />
-          <img src="assets/engineering-focus-dark.svg" alt="Engineering focus areas" width="100%" />
-        </picture>
+        <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/engineering-focus-dark.svg" alt="Engineering focus areas" width="100%" />
         <sub>Engineering areas represented across current projects — not proficiency scores.</sub>
       </td>
       <td width="50%" align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/language-radar-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/language-radar-light.svg" />
-          <img src="assets/language-radar-dark.svg" alt="HDL and programming language map" width="100%" />
-        </picture>
+        <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/language-radar-dark.svg" alt="HDL and programming language map" width="100%" />
         <sub>HDLs and programming languages used in project work.</sub>
       </td>
     </tr>
@@ -239,29 +286,18 @@ RISC-V Assembly · GNU Octave · Tcl · Bash · Git · Linux
 ## Live GitHub Dashboard
 
 <div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=pallavibehurageek-cyber&theme=discord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" width="100%" />
-</a>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=pallavibehurageek-cyber&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899&text_color=C9D1D9" alt="Live GitHub statistics" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=pallavibehurageek-cyber&hide_border=true&background=0D1117&ring=8B5CF6&fire=EC4899&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Most-used languages across public repositories" height="170" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pallavibehurageek-cyber&bg_color=0D1117&color=A78BFA&line=7C3AED&point=EC4899&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
-
+  <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/github-dashboard.svg" alt="Self-hosted live GitHub dashboard: repositories, followers, stars, forks and language distribution" width="100%" />
+  <p>
+    <a href="https://github.com/pallavibehurageek-cyber/pallavibehurageek-cyber/actions/workflows/github-dashboard.yml">
+      <img src="https://img.shields.io/badge/Dashboard-Auto--refreshing-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white" alt="Dashboard auto-refreshes using GitHub Actions" />
+    </a>
+    <a href="https://github.com/pallavibehurageek-cyber?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore-All_Repositories-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+    </a>
+  </p>
 </div>
 
-### Contribution Snake
+### Contribution Activity
 
 <div align="center">
   <picture>
@@ -271,7 +307,7 @@ RISC-V Assembly · GNU Octave · Tcl · Bash · Git · Linux
   </picture>
 </div>
 
-<sub>The contribution animation is generated by GitHub Actions on a daily schedule and on pushes to the profile repository. Live cards are provided by external GitHub README services and may occasionally be rate-limited.</sub>
+<sub>The dashboard SVG is generated and committed inside this repository by GitHub Actions. It refreshes daily and when the profile README or dashboard generator changes. Contribution snake generation runs separately.</sub>
 
 ---
 
