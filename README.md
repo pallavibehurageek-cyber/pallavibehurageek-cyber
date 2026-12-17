@@ -2,163 +2,84 @@
 
 <img src="assets/electronics-banner.svg" alt="Pallavi Behura — RTL design, verification and AI hardware" width="100%" />
 
-<table width="100%">
-  <tr>
-    <td width="27%" align="center" valign="middle">
-      <img src="https://github.com/pallavibehurageek-cyber.png" alt="Pallavi Behura GitHub profile picture" width="190" style="border-radius: 14px; border: 3px solid #7C3AED;" />
-      <p><strong>ENGINEERING PROFILE</strong><br/>Hyderabad, India 🇮🇳</p>
-      <p><sub>Prefinal-Year B.Tech ECE · Class of 2028</sub></p>
-    </td>
-    <td width="73%" valign="middle">
-      <h1>🪪 PALLAVI BEHURA</h1>
-      <p><strong>RTL Design · Design Verification · VLSI · AI/ML Hardware</strong></p>
-      <p><a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=7C3AED&width=520&lines=Designing+and+verifying+RTL+systems;Building+DSP+and+AI+hardware;Exploring+RISC-V+and+SoC+architectures;Turning+architectures+into+working+hardware" alt="Typing banner" /></a></p>
-      <p><strong>Engineering Creed:</strong> <em>Design → Simulate → Debug → Verify → Optimize</em></p>
-      <p>
-        <a href="https://github.com/pallavibehurageek-cyber"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-        <a href="https://www.linkedin.com/in/pallavi-behura-547329214/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-        <a href="mailto:pallavibehurageek@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-        <a href="https://pallavibehurageek-cyber.github.io/pallavi-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-      </p>
-      <p><img src="https://komarev.com/ghpvc/?username=pallavibehurageek-cyber&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" /></p>
-    </td>
-  </tr>
-</table>
+# Hi, I'm Pallavi Behura
+
+### Prefinal-Year B.Tech ECE | Class of 2028
+
+**RTL Design · Design Verification · Computer Architecture · DSP & AI Hardware**
+
+I build and verify digital hardware — from bus-connected peripherals and RISC-V systems to FFT, systolic-array and low-precision AI accelerators.
+
+<p>
+  <a href="https://www.linkedin.com/in/pallavi-behura-547329214/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pallavibehurageek@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://pallavibehurageek-cyber.github.io/pallavi-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About
 
-I am an Electronics and Communication Engineering student interested in **digital hardware design, RTL verification, computer architecture, and efficient AI/DSP accelerators**.
+I am an Electronics and Communication Engineering undergraduate focused on **digital design, RTL verification, computer architecture, and compute-efficient hardware**.
 
-I enjoy taking an architecture from an idea to RTL, building testbenches, debugging waveforms, and examining synthesis and implementation trade-offs. My projects span memory-mapped peripherals, processor-based SoCs, FFT accelerators, systolic arrays, and low-bit AI hardware.
+My workflow moves from architecture and RTL to simulation, debugging, verification, and implementation analysis. I enjoy understanding not only whether a design works, but also its timing, area, power, precision, and security trade-offs.
 
-**Core focus**
-- RTL design and IP development using Verilog, SystemVerilog, and VHDL
-- Design verification using testbenches, assertions, scoreboards, and functional coverage
-- RISC-V architecture, SoC integration, and AMBA AXI/APB interfaces
-- FFT/IFFT, systolic compute, and fixed-point datapaths
-- AI/ML hardware, low-bit quantization, and hardware-aware optimization
-- FPGA implementation, synthesis, timing, and PPA analysis
+**Areas I work on**
+- Verilog, SystemVerilog and VHDL design
+- AMBA AXI4-Lite/APB peripherals and verification environments
+- RISC-V processors, SoC integration and memory-mapped hardware
+- FFT/IFFT datapaths, fixed-point arithmetic and systolic compute
+- Low-precision AI/ML hardware and hardware-aware quantization
+- FPGA implementation, synthesis, timing and physical-design exploration
 
----
-
-## 🎯 Current Focus
-
-> **Building stronger RTL and verification foundations while exploring compute-efficient hardware architectures.**
-
-- Strengthening AXI4-Lite and APB protocol-level verification.
-- Completing simulator-based validation of UVM environments and assertions.
-- Improving RISC-V/SoC and accelerator design skills.
-- Exploring fixed-point DSP and low-precision AI hardware.
+**Current direction:** strengthening RTL/DV fundamentals while exploring DSP accelerators, AI hardware and hardware security. Open to relevant engineering internships and research collaborations.
 
 ---
 
-## 🚀 Featured Projects
+## Selected Engineering Projects
 
-<div align="center">
-
-<a href="https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-systolic-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-systolic-light.svg"/>
-    <img src="assets/project-systolic-dark.svg" alt="8 by 8 Weight-Stationary Systolic Array project card" width="100%"/>
-  </picture>
-</a>
-
-<a href="https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-fft-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-fft-light.svg"/>
-    <img src="assets/project-fft-dark.svg" alt="4096 point FFT IFFT accelerator project card" width="100%"/>
-  </picture>
-</a>
-
-<a href="https://github.com/pallavibehurageek-cyber/RISC-V-SoC-Custom-ML-Accelerator">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-soc-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-soc-light.svg"/>
-    <img src="assets/project-soc-dark.svg" alt="RISC-V SoC with custom ML accelerator project card" width="100%"/>
-  </picture>
-</a>
-
-<a href="https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-bfp2-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-bfp2-light.svg"/>
-    <img src="assets/project-bfp2-dark.svg" alt="Hessian-guided BFP2 accelerator project card" width="100%"/>
-  </picture>
-</a>
-
-</div>
-
-### Project Highlights
-
-- **[8×8 Weight-Stationary Systolic Array](https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array)** — 64 processing elements using weight-stationary dataflow and multiply-accumulate processing. Repository documents 80/80 directed checks and physical-design exploration.
-- **[Continuous-Flow 4096-Point FFT/IFFT](https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator)** — Radix-16³ architecture exploring conflict-free data movement, clock gating, and reduced-cycle CORDIC computation. Repository documents 15/15 functional tests.
-- **[RISC-V SoC with Custom ML Accelerator](https://github.com/pallavibehurageek-cyber/RISC-V-SoC-Custom-ML-Accelerator)** — PicoRV32-based SoC integrating AXI4-Lite, APB, BRAM, UART, firmware, and a Q4.4 fixed-point matrix datapath.
-- **[Hessian-Guided BFP2 Quantization Accelerator](https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator)** — SystemVerilog and PyTorch exploration of 2-bit block floating-point quantization and Hessian-guided grouping; validation is still in progress.
+| Project | What I built / explored | Documented results |
+|---|---|---|
+| **[Continuous-Flow 4096-Point FFT/IFFT Accelerator](https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator)** | ROM-free radix-16³ architecture with occupancy-driven clock gating, reduced-cycle CORDIC and memory word-length optimization. | 45 nm synthesis: **19.08% lower area**, **7.8% lower latency**, and **+4.4 dB SQNR** versus the reproduced baseline; 15/15 documented functional tests. |
+| **[MaskCore — Side-Channel-Aware CNN Accelerator](https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator)** | Baseline and masked CNN datapaths, shared-mask systolic-array variants, and side-channel analysis flows spanning TVLA, second-order analysis, ADLA and gate-level SDF/glitch-aware evaluation. | Includes 45 nm area/timing collateral and an experimental centre-PE QIF flow. Security conclusions are limited to the evaluated designs and analysis setup. |
+| **[Hessian-Guided BFP2 Quantization Accelerator](https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator)** | PyTorch-based Hessian-weighted block grouping and a SystemVerilog channel-scatter accelerator for 2-bit block floating-point inference. | Software evaluation reports up to **+9.9 percentage points** on ResNet-50 and approximately **+22 points** on Llama 3.2-3B for the documented E0M1 comparisons. Hardware/software decision-rule equivalence remains under evaluation. |
+| **[RISC-V SoC with Custom ML Accelerator](https://github.com/pallavibehurageek-cyber/RISC-V-SoC-Custom-ML-Accelerator)** | PicoRV32 RV32IM SoC integrating AXI4-Lite-to-APB, 8 KB BRAM, a Q4.4 matrix accelerator, APB UART and bare-metal firmware. | Vivado implementation documents **158 MHz** maximum frequency and **+3.67 ns WNS**. |
+| **[EvoFFT — Mixed-Precision FFT Exploration](https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer)** | NSGA-II-based design-space exploration for stage-wise FP4/FP8 FFT arithmetic and hardware-grounded precision selection. | ZedBoard 1024-point benchmark documents **2,280 LUTs** at **29.62 dB SQNR**. |
+| **[8×8 Weight-Stationary Systolic Array](https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array)** | 64-PE MAC array with RTL simulation and RTL-to-GDS physical-design experiments across Sky130, ASAP7 and IHP SG13G2 flows. | Includes timing, area, power and physical-design reports; Caravel integration/precheck work is ongoing. |
 
 ---
 
-## 🧪 RTL Design & Verification
+## RTL Design & Verification
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔷 AXI4-Lite PWM Peripheral</h3>
-      <strong>Verilog · AXI4-Lite · UVM-oriented verification</strong>
-      <p>Programmable PWM IP with independent AXI read/write channels, register control, WSTRB handling, breathing mode, status flags, and interrupt output.</p>
-      <ul>
-        <li>RTL and self-checking testbench.</li>
-        <li>UVM sources include driver, monitor, scoreboard, sequences, assertions, coverage, and RAL.</li>
-        <li>Full UVM/SVA simulator compilation and regression validation remain pending.</li>
-      </ul>
-      <a href="https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification"><strong>View repository →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🟠 APB RAM — RTL & UVM Verification</h3>
-      <strong>SystemVerilog · AMBA APB · Verification</strong>
-      <p>32 × 32-bit memory-mapped APB RAM with setup/access phase handling, wait-state scenarios, and modular verification sources.</p>
-      <ul>
-        <li>Driver, monitor, scoreboard, assertions, and functional-coverage sources.</li>
-        <li>Full UVM/SVA simulator regression and coverage sign-off remain to be completed.</li>
-      </ul>
-      <a href="https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification"><strong>View repository →</strong></a>
-    </td>
-  </tr>
-</table>
+### [AXI4-Lite PWM Peripheral](https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification)
 
-### More Digital Design Work
+**Verilog · AXI4-Lite · SystemVerilog · UVM-oriented verification**
 
-| Project | Focus |
-|---|---|
-| [EvoFFT — Stage-Wise Mixed-Precision FFT](https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer) | Python-driven precision assignment and FFT hardware trade-offs |
-| [MaskCore — CNN Accelerator](https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator) | Arithmetic masking concepts in a CNN hardware datapath |
-| [Tomasulo Microarchitecture Lab](https://github.com/pallavibehurageek-cyber/Tomasulo-Microarchitecture-Lab) | Reservation stations, reorder buffers, and processor microarchitecture |
-| [5-Stage MIPS32 CPU](https://github.com/pallavibehurageek-cyber/RISC-MIPS32-CPU-Verilog) | Pipelined processor RTL |
-| [8-bit UART Communication System](https://github.com/pallavibehurageek-cyber/8-bit-RTL-UART-Communication-System) | UART transmitter/receiver and loopback verification |
-| [Weighted Round-Robin Arbiter](https://github.com/pallavibehurageek-cyber/Weighted-Round-Robin-Arbiter-Verilog) | Arbitration and grant-control logic |
-| [128-Point Fixed-Point FFT](https://github.com/pallavibehurageek-cyber/128-Point-Fixed-Point-FFT-Hardware-Accelerator) | Fixed-point DSP accelerator exploration |
+- Independent read and write FSMs covering AW, W, B, AR and R channels.
+- Memory-mapped control, duty, period and status registers; WSTRB support.
+- Fixed-duty and breathing modes, sticky overflow status with write-one-to-clear behavior, and interrupt output.
+- Includes an RTL testbench and a separate UVM environment with driver, monitor, scoreboard, sequences, RAL, assertions and coverage sources. Full UVM/SVA simulator validation is documented as pending.
 
-[**Browse all repositories →**](https://github.com/pallavibehurageek-cyber?tab=repositories)
+### [APB RAM — RTL & UVM Verification](https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification)
+
+**SystemVerilog · AMBA APB · Verification**
+
+- 32-word × 32-bit memory-mapped RAM with configurable wait-state behavior.
+- Verification components include stimulus, driver, monitor, scoreboard, assertions and functional-coverage sources.
+- Covers reset, read/write integrity, wait states, boundary cases and back-to-back transfers. Full UVM/SVA regression status is documented in the repository.
+
+### More RTL & Architecture Work
+
+[Tomasulo Microarchitecture Lab](https://github.com/pallavibehurageek-cyber/Tomasulo-Microarchitecture-Lab) · [5-Stage MIPS32 CPU](https://github.com/pallavibehurageek-cyber/RISC-MIPS32-CPU-Verilog) · [8-bit UART](https://github.com/pallavibehurageek-cyber/8-bit-RTL-UART-Communication-System) · [Weighted Round-Robin Arbiter](https://github.com/pallavibehurageek-cyber/Weighted-Round-Robin-Arbiter-Verilog) · [128-Point Fixed-Point FFT](https://github.com/pallavibehurageek-cyber/128-Point-Fixed-Point-FFT-Hardware-Accelerator)
 
 ---
 
-## 🏅 Achievements & Technical Experience
+## Technical Toolkit
 
-- **Second Prize — National-Level Technical Event.**
-- **LeetCode Contest Rating — 1510 (as of December 4, 2026).**
-- **DRDL — Project Intern (two engagements):** Project work included an embedded-system controller, VHDL-based design, UART/RS-232 communication, and circuit-level simulation.
-- **IETE Hyderabad Centre — Embedded IoT Training:** Completed a 30-day technical programme.
+**HDL & digital design**
 
----
-
-## 🛠️ Technical Toolkit
-
-### RTL, Digital Design & Architecture
 ![Verilog](https://img.shields.io/badge/Verilog-2563EB?style=flat-square)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-2563EB?style=flat-square)
 ![VHDL](https://img.shields.io/badge/VHDL-2563EB?style=flat-square)
@@ -166,9 +87,8 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 ![AXI4-Lite](https://img.shields.io/badge/AXI4--Lite-0F766E?style=flat-square)
 ![APB](https://img.shields.io/badge/APB-0F766E?style=flat-square)
 
-FSMs · Datapaths · Memory-mapped peripherals · Fixed-point arithmetic · Bus protocols · Arbitration · Processor/SoC integration
+**Verification, FPGA & EDA**
 
-### Verification, Simulation & Implementation
 ![Vivado](https://img.shields.io/badge/Vivado-CC2936?style=flat-square)
 ![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog-334155?style=flat-square)
 ![GTKWave](https://img.shields.io/badge/GTKWave-334155?style=flat-square)
@@ -180,7 +100,8 @@ FSMs · Datapaths · Memory-mapped peripherals · Fixed-point arithmetic · Bus 
 
 Testbench development · Drivers · Monitors · Scoreboards · Assertions · Functional coverage · Waveform debugging · Synthesis · Timing analysis · PPA evaluation
 
-### Programming, DSP & AI/ML
+**Programming, DSP & AI/ML**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c)
 ![C++](https://img.shields.io/badge/C++-334155?style=flat-square&logo=cplusplus)
@@ -190,81 +111,22 @@ Testbench development · Drivers · Monitors · Scoreboards · Assertions · Fun
 
 RISC-V Assembly · GNU Octave · Tcl · Bash · Git · Linux
 
-### EDA & Embedded Tools
-ANSYS HFSS · Altair FEKO · ESP32 · Arduino · Antenna simulation · Embedded IoT
+---
+
+## Experience & Recognition
+
+- **Project Intern — DRDL:** embedded-system controller work involving VHDL, UART/RS-232 communication and circuit-level simulation.
+- **Second Prize — National-Level Technical Event.**
+- **IETE Hyderabad Centre:** completed a 30-day Embedded IoT technical programme.
 
 ---
 
-## 🧠 Core Engineering Foundations
-
-- **Digital Systems:** Combinational/sequential logic, FSM design, datapaths, memory interfaces.
-- **Computer Architecture:** Pipelining, processor microarchitecture, RISC-V, SoC integration.
-- **DSP & Signal Processing:** FFT/IFFT structures, fixed-point arithmetic, quantization, dataflow.
-- **Hardware Verification:** Protocol behavior, directed/randomized testing concepts, assertions, scoreboarding, functional coverage.
-- **Embedded Interfaces:** UART/RS-232, AXI4-Lite, APB, peripheral integration.
-
----
-
-## 📡 Skill & Language Radars
+## GitHub
 
 <div align="center">
-  <table width="100%">
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-focus-dark.svg"/>
-          <source media="(prefers-color-scheme: light)" srcset="assets/engineering-focus-light.svg"/>
-          <img src="assets/engineering-focus-dark.svg" alt="Hardware engineering focus radar" width="100%"/>
-        </picture>
-        <strong>Hardware Engineering Focus</strong>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/language-radar-dark.svg"/>
-          <source media="(prefers-color-scheme: light)" srcset="assets/language-radar-light.svg"/>
-          <img src="assets/language-radar-dark.svg" alt="Programming and HDL language radar" width="100%"/>
-        </picture>
-        <strong>Programming & HDL Languages</strong>
-      </td>
-    </tr>
-  </table>
-  <p><sub>These maps group areas and languages represented in current projects; they are not proficiency scores. The card below reflects GitHub's detected language distribution across public repositories.</sub></p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&theme=github_dark&hide_border=true"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&theme=default&hide_border=true"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Most used languages across public GitHub repositories" height="180"/>
-  </picture>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pallavibehurageek-cyber&show_icons=true&rank_icon=github&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavibehurageek-cyber&layout=compact&langs_count=8&hide_border=true" alt="Most used programming languages" />
 </div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pallavibehurageek-cyber&show_icons=true&include_all_commits=true&rank_icon=github&theme=github_dark&hide_border=true"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pallavibehurageek-cyber&show_icons=true&include_all_commits=true&rank_icon=github&theme=default&hide_border=true"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=pallavibehurageek-cyber&show_icons=true&include_all_commits=true&rank_icon=github&theme=github_dark&hide_border=true" alt="GitHub statistics" height="180"/>
-  </picture>
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pallavibehurageek-cyber/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pallavibehurageek-cyber/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/output/snake.svg" alt="Animated GitHub contribution graph snake" width="100%"/>
-  </picture>
-</div>
-
----
-
-## 🌱 Beyond the Code
-
-I enjoy exploring computer architecture, semiconductor design, signal processing, and problem-solving challenges. I also follow developments in VLSI and AI hardware and use personal projects to turn new ideas into practical experiments.
 
 ---
 
@@ -272,11 +134,10 @@ I enjoy exploring computer architecture, semiconductor design, signal processing
 
 **Architecture · RTL · Verification · Hardware Optimization**
 
-*Build the design. Verify the behavior. Understand the trade-offs.*
+*Design with intent. Verify with evidence. Optimize with measurement.*
 
-<a href="https://github.com/pallavibehurageek-cyber">GitHub</a> ·
-<a href="https://www.linkedin.com/in/pallavi-behura-547329214/">LinkedIn</a> ·
-<a href="https://pallavibehurageek-cyber.github.io/pallavi-portfolio/">Portfolio</a> ·
-<a href="mailto:pallavibehurageek@gmail.com">Email</a>
+[LinkedIn](https://www.linkedin.com/in/pallavi-behura-547329214/) ·
+[Portfolio](https://pallavibehurageek-cyber.github.io/pallavi-portfolio/) ·
+[Email](mailto:pallavibehurageek@gmail.com)
 
 </div>
