@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" role="img" aria-label="APB RAM RTL and verification project">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="222" rx="20" fill="#111827" stroke="#6D28D9" stroke-width="2"/>
+<rect x="18" y="18" width="112" height="188" rx="15" fill="#25164A" stroke="#6D28D9"/>
+<g fill="none" stroke="#C4B5FD" stroke-width="3"><rect x="42" y="42" width="64" height="42" rx="5"/><rect x="42" y="94" width="64" height="42" rx="5"/><path d="M53 53H95M53 64H88M53 105H95M53 116H88M74 84V94"/></g>
+<text x="158" y="48" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#C4B5FD">AMBA APB · RTL DESIGN &amp; VERIFICATION</text>
+<text x="158" y="94" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#F8FAFC">APB RAM</text>
+<text x="158" y="124" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#CBD5E1">32 × 32 memory · configurable wait states · SystemVerilog</text>
+<rect x="158" y="151" width="140" height="30" rx="15" fill="#2E1A53" stroke="#7C3AED"/><text x="228" y="171" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#DDD6FE">UVM COMPONENTS</text>
+<rect x="310" y="151" width="124" height="30" rx="15" fill="#2E1A53" stroke="#7C3AED"/><text x="372" y="171" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#DDD6FE">ASSERTIONS</text>
+<rect x="446" y="151" width="151" height="30" rx="15" fill="#2E1A53" stroke="#7C3AED"/><text x="521" y="171" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#DDD6FE">FUNCTIONAL COVERAGE</text>
+<text x="860" y="190" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#A78BFA">OPEN REPOSITORY ↗</text>
+</svg>
