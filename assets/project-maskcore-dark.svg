@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="MaskCore side-channel-aware CNN accelerator">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EC4899"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="218" rx="20" fill="#111827" stroke="#374151" stroke-width="2"/>
+<rect x="18" y="18" width="112" height="184" rx="15" fill="#1F2937" stroke="#374151"/>
+<rect x="39" y="44" width="70" height="70" rx="15" fill="url(#g)" opacity=".2"/>
+<path d="M74 53L97 62V82C97 98 86 108 74 113C62 108 51 98 51 82V62Z" fill="none" stroke="#EC4899" stroke-width="4"/>
+<path d="M63 82L71 90L87 73" fill="none" stroke="#EC4899" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="55" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#EC4899">HARDWARE SECURITY PROJECT</text>
+<text x="158" y="100" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#F8FAFC">MaskCore — CNN Accelerator</text>
+<text x="158" y="129" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#CBD5E1">Arithmetic masking · Side-channel evaluation · 45 nm PPA</text>
+<rect x="38" y="158" width="154" height="30" rx="15" fill="#273449" stroke="#475569"/><text x="115" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#F472B6">SystemVerilog</text>
+<rect x="208" y="158" width="154" height="30" rx="15" fill="#273449" stroke="#475569"/><text x="285" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#F472B6">TVLA / QIF</text>
+<rect x="378" y="158" width="154" height="30" rx="15" fill="#273449" stroke="#475569"/><text x="455" y="178" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#F472B6">RTL / PPA</text>
+<text x="856" y="188" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#94A3B8">VIEW PROJECT ↗</text>
+</svg>
