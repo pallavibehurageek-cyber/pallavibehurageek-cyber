@@ -225,7 +225,7 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/GNU_Octave-0790C0?style=for-the-badge" alt="GNU Octave" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/FFT_/_IFFT-7C3AED?style=for-the-badge" alt="FFT and IFFT" />
+  <img src="https://img.shields.io/badge/FFT_IFFT-7C3AED?style=for-the-badge" alt="FFT and IFFT" />
   <img src="https://img.shields.io/badge/Fixed--Point_DSP-6D28D9?style=for-the-badge" alt="Fixed-point DSP" />
   <img src="https://img.shields.io/badge/CORDIC-7C3AED?style=for-the-badge" alt="CORDIC" />
   <img src="https://img.shields.io/badge/FP4_/_FP8-9333EA?style=for-the-badge" alt="FP4 and FP8" />
@@ -240,7 +240,7 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/TVLA-BE185D?style=for-the-badge" alt="TVLA" />
   <img src="https://img.shields.io/badge/ADLA-DB2777?style=for-the-badge" alt="ADLA" />
   <img src="https://img.shields.io/badge/Second--Order_Analysis-9D174D?style=for-the-badge" alt="Second-order analysis" />
-  <img src="https://img.shields.io/badge/SDF_/_Glitch_Analysis-831843?style=for-the-badge" alt="SDF and glitch analysis" />
+  <img src="https://img.shields.io/badge/SDF_Glitch_Analysis-831843?style=for-the-badge" alt="SDF and glitch analysis" />
   <img src="https://img.shields.io/badge/45_nm_PDK-7F1D1D?style=for-the-badge" alt="45 nm PDK" />
   <img src="https://img.shields.io/badge/PPA_Analysis-9F1239?style=for-the-badge" alt="PPA analysis" />
 </p>
