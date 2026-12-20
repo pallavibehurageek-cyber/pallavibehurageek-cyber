@@ -36,7 +36,6 @@
 <p>
   <a href="#about">About</a> ·
   <a href="#featured-project-gallery">Projects</a> ·
-  <a href="#amba-peripheral-rtl--verification">AMBA RTL & DV</a> ·
   <a href="#technical-toolkit">Technical Toolkit</a> ·
   <a href="#live-github-dashboard">GitHub Dashboard</a>
 </p>
