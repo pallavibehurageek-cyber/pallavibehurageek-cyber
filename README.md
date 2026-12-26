@@ -60,6 +60,8 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 
 **Current direction:** strengthening RTL/DV fundamentals while exploring DSP accelerators, AI hardware and hardware security. Open to relevant engineering internships and research collaborations.
 
+**Competitive programming:** [LeetCode — 2,012 contest rating · Knight · Top 2.51%](https://leetcode.com/u/secrethate_123/) (profile snapshot at the time of this update).
+
 ---
 
 ## Featured Project Gallery
@@ -92,8 +94,8 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
     </tr>
     <tr>
       <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/RISC-V-SoC-Custom-ML-Accelerator">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-soc-dark.svg" alt="RISC-V SoC with custom ML accelerator" width="100%" />
+        <a href="https://github.com/pallavibehurageek-cyber/RISC-V-Advanced-Microarchitecture-Systems">
+          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-soc-dark.svg" alt="StrataSilicon RISC-V SoC and custom compute systems" width="100%" />
         </a>
       </td>
       <td width="50%" align="center" valign="middle">
@@ -123,7 +125,7 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 - **[Hessian-Guided BFP2 Accelerator](https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator):** Hessian-weighted grouping and a SystemVerilog channel-scatter engine for 2-bit block floating-point inference. The documented software E0M1 comparisons report up to +9.9 percentage points on ResNet-50 and approximately +22 points on Llama 3.2-3B; hardware/software equivalence is still under evaluation.
 - **[4096-Point FFT/IFFT Accelerator](https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator):** ROM-free radix-16³ continuous-flow architecture with clock gating, reduced-cycle CORDIC and memory word-length optimization. The documented 45 nm synthesis comparison reports **19.08% lower area**, **7.8% lower latency** and **+4.4 dB SQNR** versus the reproduced baseline.
 - **[8×8 Weight-Stationary Systolic Array](https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array):** 64-PE MAC array with RTL simulation and RTL-to-GDS experiments across Sky130, ASAP7 and IHP SG13G2. The repository distinguishes block-level physical-design results from full-chip sign-off or fabrication.
-- **[RISC-V SoC with Custom ML Accelerator](https://github.com/pallavibehurageek-cyber/RISC-V-SoC-Custom-ML-Accelerator):** PicoRV32 RV32IM, AXI4-Lite-to-APB, 8 KB BRAM, Q4.4 matrix datapath, APB UART and bare-metal firmware. Vivado results document **158 MHz** and **+3.67 ns WNS**.
+- **[StrataSilicon — RISC-V SoC & Custom Compute Systems](https://github.com/pallavibehurageek-cyber/RISC-V-Advanced-Microarchitecture-Systems):** a multi-design project comprising a primary PicoRV32 RV32IM SoC with AXI4-Lite-to-APB, 8 KB BRAM, APB UART/DMA peripherals and an active Q4.4 4×4 single-MAC matrix engine; a separate five-stage RV32IM CPU/reference SoC; and a separate 4×4 INT8 systolic accelerator. Its DDR3 subsystem includes a round-robin multiport arbiter, tagged read-response routing, AXI4-Lite-to-128-bit MIG adapter and dedicated fixed 4×4 matrix DMA. The DMA is not a general-purpose tensor engine. UVM environments target the five-stage core and systolic accelerator, not the primary PicoRV32 SoC. Firmware and testbench collateral are included; physical DDR3 board validation and post-integration timing closure are not claimed.
 - **[EvoFFT — Mixed-Precision FFT](https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer):** NSGA-II-based stage-wise FP4/FP8 precision exploration. The ZedBoard 1024-point benchmark documents **2,280 LUTs** at **29.62 dB SQNR**.
 
 ---
@@ -197,12 +199,18 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/Icarus_Verilog-334155?style=for-the-badge" alt="Icarus Verilog" />
   <img src="https://img.shields.io/badge/Riviera--PRO-475569?style=for-the-badge" alt="Riviera-PRO" />
   <img src="https://img.shields.io/badge/GTKWave-475569?style=for-the-badge" alt="GTKWave" />
+  <img src="https://img.shields.io/badge/Verilator-39457E?style=for-the-badge" alt="Verilator" />
+  <img src="https://img.shields.io/badge/GHDL-1D4ED8?style=for-the-badge" alt="GHDL" />
   <img src="https://img.shields.io/badge/Yosys-166534?style=for-the-badge" alt="Yosys" />
   <img src="https://img.shields.io/badge/Cadence_Genus-B91C1C?style=for-the-badge" alt="Cadence Genus" />
   <img src="https://img.shields.io/badge/OpenROAD-0F766E?style=for-the-badge" alt="OpenROAD" />
   <img src="https://img.shields.io/badge/OpenRAM-0F766E?style=for-the-badge" alt="OpenRAM" />
+  <img src="https://img.shields.io/badge/OpenLane_2-2563EB?style=for-the-badge" alt="OpenLane 2" />
+  <img src="https://img.shields.io/badge/LibreLane-0F766E?style=for-the-badge" alt="LibreLane" />
+  <img src="https://img.shields.io/badge/KLayout-334155?style=for-the-badge" alt="KLayout" />
 </p>
 <p align="center"><sub>RTL simulation · FPGA synthesis and implementation · ASIC synthesis · Timing analysis · PPA evaluation · Physical-design experiments</sub></p>
+<p align="center"><sub>Additional flow exposure: OpenLane 2 · LibreLane · KLayout · OpenSTA · OpenRAM · Sky130 / ASAP7 / IHP SG13G2 collateral</sub></p>
 
 <p align="center"><strong>PROGRAMMING · AUTOMATION · DEVELOPMENT</strong></p>
 <p align="center">
