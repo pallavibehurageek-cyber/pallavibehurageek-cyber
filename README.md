@@ -121,6 +121,8 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
 
 ### Project Highlights
 
+- **[VSA Factorizer — Projection Quantization vs. Noise](https://github.com/pallavibehurageek-cyber/vsa-factorizer-quant-vs-noise):** developed a NumPy resonator-style factorization study comparing 4-bit shared-exponent projection quantization with injected Gaussian noise. In the simplified D=1024, M=64, F=3 setting, a 300-trial run reported 87.7% decoded recovery when zeroed projection entries received random signs versus 33.3% when they retained their previous signs; about 22.6% of projection entries were zeroed. This is an element-wise-binding toy model, not a CogSys circular-convolution reproduction, and it has no hardware PPA claim.
+
 - **[MaskCore — Side-Channel-Aware CNN Accelerator](https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator):** arithmetic masking across CNN datapath variants, protected RTL, first- and second-order TVLA, ADLA, gate-level SDF/glitch-aware analysis, and an experimental centre-PE QIF flow. Includes 45 nm area and timing collateral. QIF is a local zero-delay experiment, not a full-chip security claim.
 - **[Hessian-Guided BFP2 Accelerator](https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator):** Hessian-weighted grouping and a SystemVerilog channel-scatter engine for 2-bit block floating-point inference. The documented software E0M1 comparisons report up to +9.9 percentage points on ResNet-50 and approximately +22 points on Llama 3.2-3B; hardware/software equivalence is still under evaluation.
 - **[4096-Point FFT/IFFT Accelerator](https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator):** ROM-free radix-16³ continuous-flow architecture with clock gating, reduced-cycle CORDIC and memory word-length optimization. The documented 45 nm synthesis comparison reports **19.08% lower area**, **7.8% lower latency** and **+4.4 dB SQNR** versus the reproduced baseline.
@@ -238,8 +240,9 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/FP4_FP8-9333EA?style=for-the-badge" alt="FP4 and FP8" />
   <img src="https://img.shields.io/badge/Block_Floating_Point-6D28D9?style=for-the-badge" alt="Block floating point" />
   <img src="https://img.shields.io/badge/Quantization-7E22CE?style=for-the-badge" alt="Quantization" />
+  <img src="https://img.shields.io/badge/VSA_Resonator_Models-0E7490?style=for-the-badge" alt="VSA resonator models" />
 </p>
-<p align="center"><sub>Radix FFT · Matrix multiplication · Systolic arrays · Low-bit inference · Hessian-guided grouping · Hardware/software evaluation</sub></p>
+<p align="center"><sub>Radix FFT · Matrix multiplication · Systolic arrays · Low-bit inference · Hessian-guided grouping · Vector-symbolic factorization · Hardware/software evaluation</sub></p>
 
 <p align="center"><strong>HARDWARE SECURITY · IMPLEMENTATION ANALYSIS</strong></p>
 <p align="center">
