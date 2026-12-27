@@ -13,7 +13,7 @@
     </td>
     <td width="75%" valign="middle">
       <h1>Hi, I'm Pallavi Behura 👋</h1>
-      <h3>RTL Design · Design Verification · Computer Architecture · DSP & AI Hardware</h3>
+      <h3>RTL Design · Design Verification · SoC Architecture · DSP & AI Hardware · ReRAM CIM</h3>
       <a href="https://readme-typing-svg.demolab.com">
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1100&color=A78BFA&center=false&vCenter=true&width=590&lines=Designing+and+verifying+RTL+systems;Building+DSP+and+AI+hardware;Exploring+RISC-V+and+SoC+architectures;Optimizing+hardware+through+measurement" alt="Animated engineering focus" />
       </a>
@@ -46,91 +46,50 @@
 
 ## About
 
-I am an Electronics and Communication Engineering undergraduate focused on **digital hardware design, RTL verification, computer architecture, and compute-efficient hardware**.
+I am a **pre-final-year B.Tech Electronics and Communication Engineering student (2028)** focused on digital hardware engineering: RTL design and verification, computer architecture, DSP accelerators, low-precision AI hardware, compute-in-memory and hardware security.
 
-I enjoy taking an architecture from an idea to RTL, building testbenches, debugging waveforms, and examining implementation trade-offs. My projects span memory-mapped peripherals, processor-based SoCs, FFT accelerators, systolic arrays, low-bit AI hardware, and side-channel-aware design.
+I design systems from architecture through RTL, simulation, debugging and verification, then evaluate implementation trade-offs through FPGA, synthesis, timing and PPA workflows. My recent work includes a side-channel-aware CNN datapath, an FP2 differential 2T2R ReRAM compute-in-memory accelerator, a 4096-point FFT/IFFT, RISC-V SoC integration and mixed-precision accelerators.
 
-**Engineering interests**
-- Verilog, SystemVerilog and VHDL design
-- AMBA AXI4-Lite/APB interfaces and verification
-- RISC-V processors, SoC integration and memory-mapped hardware
-- FFT/IFFT datapaths, fixed-point arithmetic and systolic compute
-- AI/ML hardware, low-bit quantization and hardware-aware optimization
-- FPGA implementation, synthesis, timing, PPA and hardware security
+**Current engineering interests**
+- Advanced RTL microarchitecture, SystemVerilog verification and AMBA IP
+- RISC-V processors, SoC integration, memory-mapped peripherals and custom accelerators
+- DSP datapaths, FFT/IFFT, fixed-point arithmetic and PPA optimization
+- Low-bit AI inference, BFP/FP formats and hardware/software co-design
+- ReRAM compute-in-memory, analog-aware modelling and hardware security
 
-**Current direction:** strengthening RTL/DV fundamentals while exploring DSP accelerators, AI hardware and hardware security. Open to relevant engineering internships and research collaborations.
-
-**Competitive programming:** [LeetCode — 2,012 contest rating · Knight · Top 2.51%](https://leetcode.com/u/secrethate_123/) (profile snapshot at the time of this update).
+Open to **RTL/DV, FPGA, ASIC design and AI-hardware research/internship opportunities**.
 
 ---
-
 ## Featured Project Gallery
 
 <div align="center">
   <table width="100%">
     <tr>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-maskcore-dark.svg" alt="MaskCore side-channel-aware CNN accelerator" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-bfp2-dark.svg" alt="Hessian-guided BFP2 accelerator" width="100%" />
-        </a>
-      </td>
+      <td width="50%" align="center"><a href="https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator"><img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-maskcore-dark.svg" alt="MaskCore side-channel-aware CNN accelerator" width="100%" /></a></td>
+      <td width="50%" align="center"><a href="https://github.com/pallavibehurageek-cyber/FP2-2T2R-ReRAM-CIM-LGC"><img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-bfp2-dark.svg" alt="FP2 differential 2T2R ReRAM compute-in-memory accelerator" width="100%" /></a></td>
     </tr>
     <tr>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-fft-dark.svg" alt="4096-point FFT and IFFT accelerator" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-systolic-dark.svg" alt="8 by 8 weight-stationary systolic array" width="100%" />
-        </a>
-      </td>
+      <td width="50%" align="center"><a href="https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator"><img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-fft-dark.svg" alt="4096-point FFT/IFFT accelerator" width="100%" /></a></td>
+      <td width="50%" align="center"><a href="https://github.com/pallavibehurageek-cyber/StrataSilicon"><img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-soc-dark.svg" alt="StrataSilicon RISC-V SoC and custom compute systems" width="100%" /></a></td>
     </tr>
     <tr>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/RISC-V-Advanced-Microarchitecture-Systems">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-soc-dark.svg" alt="StrataSilicon RISC-V SoC and custom compute systems" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-evofft.svg" alt="EvoFFT mixed-precision FFT optimizer" width="100%" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-apb-ram.svg" alt="APB RAM RTL and UVM verification project" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center" valign="middle">
-        <a href="https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification">
-          <img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-axi-pwm.svg" alt="AXI4-Lite PWM peripheral RTL and verification project" width="100%" />
-        </a>
-      </td>
+      <td width="50%" align="center"><a href="https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator"><img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-bfp2-dark.svg" alt="Hessian-guided BFP2 accelerator" width="100%" /></a></td>
+      <td width="50%" align="center"><a href="https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array"><img src="https://raw.githubusercontent.com/pallavibehurageek-cyber/pallavibehurageek-cyber/main/assets/project-systolic-dark.svg" alt="8 by 8 weight-stationary systolic array" width="100%" /></a></td>
     </tr>
   </table>
 </div>
 
 ### Project Highlights
 
-
-- **[MaskCore — Side-Channel-Aware CNN Accelerator](https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator):** arithmetic masking across CNN datapath variants, protected RTL, first- and second-order TVLA, ADLA, gate-level SDF/glitch-aware analysis, and an experimental centre-PE QIF flow. Includes 45 nm area and timing collateral. QIF is a local zero-delay experiment, not a full-chip security claim.
-- **[Hessian-Guided BFP2 Accelerator](https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator):** Hessian-weighted grouping and a SystemVerilog channel-scatter engine for 2-bit block floating-point inference. The documented software E0M1 comparisons report up to +9.9 percentage points on ResNet-50 and approximately +22 points on Llama 3.2-3B; hardware/software equivalence is still under evaluation.
-- **[4096-Point FFT/IFFT Accelerator](https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator):** ROM-free radix-16³ continuous-flow architecture with clock gating, reduced-cycle CORDIC and memory word-length optimization. The documented 45 nm synthesis comparison reports **19.08% lower area**, **7.8% lower latency** and **+4.4 dB SQNR** versus the reproduced baseline.
-- **[8×8 Weight-Stationary Systolic Array](https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array):** 64-PE MAC array with RTL simulation and RTL-to-GDS experiments across Sky130, ASAP7 and IHP SG13G2. The repository distinguishes block-level physical-design results from full-chip sign-off or fabrication.
-- **[StrataSilicon — RISC-V SoC & Custom Compute Systems](https://github.com/pallavibehurageek-cyber/RISC-V-Advanced-Microarchitecture-Systems):** a multi-design project comprising a primary PicoRV32 RV32IM SoC with AXI4-Lite-to-APB, 8 KB BRAM, APB UART/DMA peripherals and an active Q4.4 4×4 single-MAC matrix engine; a separate five-stage RV32IM CPU/reference SoC; and a separate 4×4 INT8 systolic accelerator. Its DDR3 subsystem includes a round-robin multiport arbiter, tagged read-response routing, AXI4-Lite-to-128-bit MIG adapter and dedicated fixed 4×4 matrix DMA. The DMA is not a general-purpose tensor engine. UVM environments target the five-stage core and systolic accelerator, not the primary PicoRV32 SoC. Firmware and testbench collateral are included; physical DDR3 board validation and post-integration timing closure are not claimed.
-- **[EvoFFT — Mixed-Precision FFT](https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer):** NSGA-II-based stage-wise FP4/FP8 precision exploration. The ZedBoard 1024-point benchmark documents **2,280 LUTs** at **29.62 dB SQNR**.
+- **[MaskCore — Side-Channel-Aware CNN Accelerator](https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator):** baseline and arithmetic-masked SystemVerilog CNN datapaths, functional testbenches, first-/second-order TVLA, ADLA, gate-level SDF/glitch-aware analysis and 45 nm area/timing collateral. Results are limited to the documented evaluation setup.
+- **[ReRAM-CIM-LGC — FP2 Differential 2T2R Compute-in-Memory](https://github.com/pallavibehurageek-cyber/FP2-2T2R-ReRAM-CIM-LGC):** designed and implemented an FP2-E1M0 CNN accelerator with differential 2T2R ReRAM crossbars, Python inference/resistive-network models, ngspice validation, Verilog-A device-model integration and SystemVerilog datapath/streaming RTL. Modeled ResNet-18/CIFAR-10 readout with loading-gain compensation matched 92.4–92.8% FP2 digital Top-1 accuracy across B=M=32–256; simulation, not silicon measurement.
+- **[4096-Point FFT/IFFT Accelerator](https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator):** ROM-free radix-16³ continuous-flow architecture with occupancy-driven clock gating, reduced-cycle CORDIC and memory word-length optimization. Documented 45 nm comparison: 19.08% lower area, 7.8% lower latency and +4.4 dB SQNR versus reproduced baseline.
+- **[StrataSilicon — RISC-V SoC & Custom Compute](https://github.com/pallavibehurageek-cyber/StrataSilicon):** PicoRV32 RV32IM SoC with AXI4-Lite-to-APB, BRAM, Q4.4 matrix engine and DDR3 MIG-side arbiter/DMA; separate five-stage RV32IM reference core and INT8 systolic accelerator.
+- **[Hessian-Guided BFP2 Accelerator](https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator):** Hessian-weighted grouping and a SystemVerilog channel-scatter engine for 2-bit block-floating-point inference. Element-level end-to-end equivalence across all mixed-channel groups remains under development.
+- **[8×8 Weight-Stationary Systolic Array](https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array):** 64-PE MAC array, self-checking RTL and block-level RTL-to-GDS experiments across Sky130, ASAP7 and IHP SG13G2.
+- **[EvoFFT — Stage-Wise Mixed-Precision FFT](https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer):** NSGA-II FP4/FP8 stage allocation and generated Verilog; Zynq-7020 N=1024 implementation at 2,280 LUTs and 29.62 dB SQNR.
 
 ---
-
 ## AMBA Peripheral RTL & Verification
 
 <div align="center">
@@ -227,7 +186,7 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-<p align="center"><strong>DSP · NUMERICAL COMPUTING · AI HARDWARE</strong></p>
+<p align="center"><strong>DSP · AI HARDWARE · ANALOG CIM</strong></p>
 <p align="center">
   <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge" alt="MATLAB" />
   <img src="https://img.shields.io/badge/GNU_Octave-0790C0?style=for-the-badge" alt="GNU Octave" />
@@ -238,6 +197,8 @@ I enjoy taking an architecture from an idea to RTL, building testbenches, debugg
   <img src="https://img.shields.io/badge/CORDIC-7C3AED?style=for-the-badge" alt="CORDIC" />
   <img src="https://img.shields.io/badge/FP4_FP8-9333EA?style=for-the-badge" alt="FP4 and FP8" />
   <img src="https://img.shields.io/badge/Block_Floating_Point-6D28D9?style=for-the-badge" alt="Block floating point" />
+  <img src="https://img.shields.io/badge/FP2_E1M0-7C3AED?style=for-the-badge" alt="FP2 E1M0" />
+  <img src="https://img.shields.io/badge/ReRAM_CIM-0F766E?style=for-the-badge" alt="ReRAM compute-in-memory" />
   <img src="https://img.shields.io/badge/Quantization-7E22CE?style=for-the-badge" alt="Quantization" />
 </p>
 <p align="center"><sub>Radix FFT · Matrix multiplication · Systolic arrays · Low-bit inference · Hessian-guided grouping · Hardware/software evaluation</sub></p>
